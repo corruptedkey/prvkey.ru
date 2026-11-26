@@ -85,7 +85,7 @@ onMounted(async () => {
   console.debug('[GitHubProjects] Fetching repos from GitHub API');
   try {
     const res = await fetch(
-      'https://api.github.com/users/keydevelops/repos?sort=updated&per_page=20',
+      'https://api.github.com/users/corruptedkey/repos?sort=updated&per_page=20',
     );
     if (!res.ok) throw new Error('Failed to fetch projects');
     const json: Repo[] = await res.json();
