@@ -107,7 +107,7 @@ function scrollToProjects() {
           </div>
 
           <div class="flex items-center gap-6 pt-4" data-testid="container-socials">
-            <SocialLink href="https://github.com/keydevelops" label="GitHub">
+            <SocialLink href="https://github.com/corruptedkey" label="GitHub">
               <svg viewBox="0 0 24 24" class="w-6 h-6" fill="currentColor"><path :d="siGithub.path" /></svg>
             </SocialLink>
             <SocialLink href="https://t.me/corruptedkeyy" label="Telegram">
@@ -172,7 +172,7 @@ function scrollToProjects() {
             &copy; {{ currentYear }} <GlitchText text="privatekey" />. <span>_ EOF</span>
           </p>
           <div class="flex items-center gap-4">
-            <a href="https://github.com/keydevelops" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">GitHub</a>
+            <a href="https://github.com/corruptedkey" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">GitHub</a>
             <a href="https://t.me/corruptedkeyy" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">Telegram</a>
             <a href="https://discord.com/users/680636323471818876" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">Discord</a>
           </div>
